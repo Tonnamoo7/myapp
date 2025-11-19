@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fruit Classifier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🍌🍊🍎 แยกประเภทผลไม้</h1>
+      <p>อัปโหลดรูปผลไม้ของคุณ แล้วระบบจะแยกเป็นหมวดหมู่</p>
+    </header>
+
+    <div class="upload-section">
+      <input type="file" id="imageInput" multiple accept="image/*">
+      <button id="classifyBtn">แยกประเภท</button>
+    </div>
+
+    <section class="categories">
+      <div class="category">
+        <h2>กล้วย 🍌</h2>
+        <div id="banana" class="images"></div>
+      </div>
+      <div class="category">
+        <h2>ส้ม 🍊</h2>
+        <div id="orange" class="images"></div>
+      </div>
+      <div class="category">
+        <h2>แอปเปิ้ล 🍎</h2>
+        <div id="apple" class="images"></div>
+      </div>
+      <div class="category">
+        <h2>ผลไม้รวม 🥝🍇🍉</h2>
+        <div id="mixed" class="images"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
